@@ -2,7 +2,7 @@
 
 一个带有日月变形动画（Framer Motion）与圆形扩散/收缩切换效果（View Transitions API）的 React 亮色/暗色切换组件。
 
-在线演示：[https://msktmi.com/react-animated-theme-toggle/](https://msktmi.com/react-animated-theme-toggle/)
+在线演示：[https://demo.msktmi.com/react-animated-theme-toggle/](https://demo.msktmi.com/react-animated-theme-toggle/)
 
 - 无 `shadcn`、`@radix-ui/react-slot`、`class-variance-authority`、`next-intl` 或 Tailwind 强依赖，可在任意 React / Vite / Next.js 项目中使用。
 - 默认仅支持 `light` / `dark` 切换（移除“跟随系统”，默认亮色）。
