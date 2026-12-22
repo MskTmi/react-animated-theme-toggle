@@ -1,0 +1,24 @@
+/* View Transition circular reveal/shrink theme animation */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none !important;
+  mix-blend-mode: normal;
+}
+
+/* Default: new snapshot on top (light theme expands from click origin) */
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+::view-transition-new(root) {
+  z-index: 2147483646;
+}
+
+/* Switching to dark: old light snapshot stays on top and shrinks away */
+[data-theme-transitioning="to-dark"]::view-transition-old(root) {
+  z-index: 2147483646;
+}
+
+[data-theme-transitioning="to-dark"]::view-transition-new(root) {
+  z-index: 1;
+}

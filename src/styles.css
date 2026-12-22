@@ -1,0 +1,44 @@
+@import "./theme-transition.css";
+
+.att-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border, #e5e7eb);
+  background-color: var(--background, #ffffff);
+  color: var(--foreground, #111827);
+  cursor: pointer;
+  transition: transform 200ms ease, background-color 150ms ease,
+    border-color 150ms ease;
+}
+
+.dark .att-button {
+  border-color: var(--border, rgba(255, 255, 255, 0.16));
+  background-color: var(--background, #111827);
+  color: var(--foreground, #f9fafb);
+}
+
+.att-button:hover {
+  transform: scale(1.05);
+  background-color: var(--accent, #f3f4f6);
+}
+
+.dark .att-button:hover {
+  background-color: var(--accent, rgba(255, 255, 255, 0.08));
+}
+
+.att-button:focus-visible {
+  outline: 2px solid var(--ring, #6366f1);
+  outline-offset: 2px;
+}
+
+.att-button:disabled {
+  pointer-events: none;
+  opacity: 0.5;
+}
